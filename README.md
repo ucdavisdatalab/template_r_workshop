@@ -95,12 +95,11 @@ To make alterations to the reader:
     packages your code uses.
 
 5.  When you're finished, `git add`:
-    - Any files you edited directly
-    - Any supporting media you added to `docs/` or `img/`
-    - The entire `docs/` directory
-    - The entire `_bookdown_files/` directory (contains the R Markdown cache)
-    - The `.gitattributes` file (if you added a large file)
-    * The `renv.lock` file
+    - Any files you added or edited directly, including in `data/` and `img/`
+    - `docs/` (all of it)
+    - `_bookdown_files/` (contains the **knitr** cache)
+    * `renv.lock` (contains the **renv** package list)
+    - `.gitattributes` (contains the Git LFS file list)
 
     Then `git commit` and `git push`. The live web page will update
     automatically after 1-10 minutes.
