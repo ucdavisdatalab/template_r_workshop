@@ -1,9 +1,9 @@
 # Template: Workshop Reader
 
 This repository is a template for workshop readers for the UC Davis DataLab.
-This template uses and **bookdown** to knit the reader. You can also optionally
-use **renv** to manage packages and Git Large File Storage to manage large
-files (instructions included).
+This template uses **bookdown** to knit the reader. You can also optionally use
+**renv** to manage packages and Git Large File Storage to manage large files
+(instructions included).
 
 To get started, create a new repo on GitHub from this template
 ([instructions][gh]), then `git clone` your new repo.
@@ -87,8 +87,7 @@ To make alterations to the reader:
     - Begins with a first-level header (like `# This`). This will be the title
       of your chapter. Subsequent section headers should be second-level
       headers (like `## This`) or below.
-    - Uses caching for resource-intensive code (see [Resource-intensive
-      Code](#resource-intensive-code)).
+    - Uses caching for resource-intensive code (see [Caching](#caching)).
 
     Put any supporting resources in `data/` or `img/`. For large files, see
     [Large Files](#large-files). You do not need to
@@ -113,7 +112,7 @@ To make alterations to the reader:
     automatically after 1-10 minutes.
 
 
-### Resource-intensive Code
+### Caching
 
 If one of your code chunks takes a lot of time or memory to run, consider
 caching the result, so the chunk won't run every time someone knits the
