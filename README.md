@@ -90,12 +90,17 @@ To make alterations to the reader:
 3.  Run the script `knit.R` to regenerate the HTML files in the `docs/`. You
     can do this in the shell with `./knit.R` or in R with `source("knit.R")`.
 
-4.  When you're finished, `git add`:
+4.  Run `renv::snapshot()` in an R session at the top level of the repo to
+    update the project package library. This will automatically add any
+    packages your code uses.
+
+5.  When you're finished, `git add`:
     - Any files you edited directly
     - Any supporting media you added to `docs/` or `img/`
     - The entire `docs/` directory
     - The entire `_bookdown_files/` directory (contains the R Markdown cache)
     - The `.gitattributes` file (if you added a large file)
+    * The `renv.lock` file
 
     Then `git commit` and `git push`. The live web page will update
     automatically after 1-10 minutes.
