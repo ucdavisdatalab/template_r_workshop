@@ -1,9 +1,9 @@
 # Template: Workshop Reader
 
 This repository is a template for workshop readers for the UC Davis DataLab.
-By default, this template uses **renv** to manage packages and **bookdown** to
-knit the reader. You can also optionally use Git Large File Storage to manage
-large files (instructions included).
+This template uses and **bookdown** to knit the reader. You can also optionally
+use **renv** to manage packages and Git Large File Storage to manage large
+files (instructions included).
 
 To get started, create a new repo on GitHub from this template
 ([instructions][gh]), then `git clone` your new repo.
@@ -13,19 +13,38 @@ To get started, create a new repo on GitHub from this template
 Once you've cloned the repo, here's a checklist of things to do to prepare the
 repo:
 
-1. `README.md`: Replace the all-caps text with your workshop details.
+1. **renv** (optional): To set up **renv**, open R at the top level of the repo
+   and run:
+
+    ```r
+    renv::init()
+    ```
+
+    Restart R. Then, to install the **bookdown** toolchain to the project
+    package library, run:
+
+    ```r
+    install.packages("bookdown")
+    renv::snapshot()
+    ```
+
+    You can skip this step if you're not going to use **renv**.
+
+2. `index.Rmd`: Replace the all-caps text with your workshop details.
+    + Title (in 2 places, 1 of them in the `output:` HTML block)
+    + Author's name
+    + Repo name (in 4 places, 2 of them in the `output:` HTML block)
+    + Description, learning goals, & prerequisites
+
+3. `README.md`: Replace the all-caps text with your workshop details.
     + Title
     + Quarter & year
     + Author's name & email
     + Reader URL
     + Event URL
     + Description, learning goals, & prerequisites
-2. `index.Rmd`: Replace the all-caps text with your workshop details.
-    + Title (in 2 places, 1 of them in the `output:` HTML block)
-    + Author's name
-    + Repo name (in 4 places, 2 of them in the `output:` HTML block)
-    + Description, learning goals, & prerequisites
-3. `README.md`: Remove these template instructions, which end at the `#
+
+4. `README.md`: Remove these template instructions, which end at the `#
    Workshop:` header below
 
 
