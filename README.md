@@ -16,15 +16,20 @@ repo:
 1. `README.md`: Replace the all-caps text with your workshop details.
     + Title
     + Quarter & year
-    + Instructor name & email
+    + Author's name & email
     + Reader URL
     + Event URL
     + Description, learning goals, & prerequisites
-2. `README.md`: Remove these template instructions, which end at the `#
+2. `index.Rmd`: Replace the all-caps text with your workshop details.
+    + Title (in 2 places, 1 of them in the `output:` HTML block)
+    + Author's name
+    + Repo name (in 4 places, 2 of them in the `output:` HTML block)
+    + Description, learning goals, & prerequisites
+3. `README.md`: Remove these template instructions, which end at the `#
    Workshop:` header below
 
 
-# Workshop: TITLE
+# Workshop: YOUR WORKSHOP TITLE
 
 _[UC Davis DataLab](https://datalab.ucdavis.edu/)_  
 _Spring 2021_  
@@ -33,7 +38,7 @@ _Instructor: YOUR NAME <<YOUR_EMAIL@ucdavis.edu>>_
 * [Reader](https://ucdavisdatalab.github.io/YOUR_REPOSITORY/)
 * [Event Page](https://datalab.ucdavis.edu/eventscalendar/YOUR_EVENT/)
 
-DESCRIPTION, LEARNING GOALS, PREREQUISITES, ETC
+YOUR DESCRIPTION, LEARNING GOALS, PREREQUISITES, ETC
 
 
 ## Contributing
