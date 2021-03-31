@@ -44,16 +44,16 @@ repo:
     + Event URL
     + Description, learning goals, & prerequisites
 
-4. `README.md`: Remove these template instructions, which end at the `#
-   Workshop:` header below
-
-5. `git add` all changed files, then `git commit` and `git push`.
-
-6. GitHub: In the repo's About section, add the reader URL and appropriate
+4. GitHub: In the repo's About section, add the reader URL and appropriate
    tags.
 
-7. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
+5. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
    `master` and the directory to `docs/`.
+
+6. `README.md`: Remove these template instructions, which end at the `#
+   Workshop:` header below
+
+7. `git add` all changed files, then `git commit` and `git push`.
 
 
 # Workshop: YOUR WORKSHOP TITLE
