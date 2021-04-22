@@ -158,6 +158,14 @@ GitHub provides 1 GB of storage and 1 GB of monthly bandwidth free per repo for
 large files. If your large file is more than 50 MB, check with the other
 contributors before adding it.
 
+### Github Actions
+
+GitHub Actions can be set up to automatically render your reader when you push 
+new content to a repo. If you would like to use this function, download the 
+materials in [datalab-dev/utilities/render_bookdown_site][render-site] and 
+follow the instructions there.
+
+[render-site]: https://github.com/datalab-dev/utilities/tree/main/render_bookdown_site
 
 ## Setup
 
