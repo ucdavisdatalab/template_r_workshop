@@ -106,7 +106,9 @@ To make alterations to the reader:
     - `docs/` (all of it)
     - `_bookdown_files/` (contains the **knitr** cache)
     * `renv.lock` (contains the **renv** package list)
+<!--
     - `.gitattributes` (contains the Git LFS file list)
+-->
 
     Then `git commit` and `git push`. The live web page will update
     automatically after 1-10 minutes.
@@ -134,6 +136,7 @@ use external libraries. Because of this, it's best to leave caching off for
 code chunks that are not resource-intensive.
 
 
+<!--
 ### Large Files
 
 If you want to include a large file (say over 1 MB), you should use git LFS.
@@ -157,6 +160,7 @@ automatically intercede as needed.
 GitHub provides 1 GB of storage and 1 GB of monthly bandwidth free per repo for
 large files. If your large file is more than 50 MB, check with the other
 contributors before adding it.
+-->
 
 ### Github Actions
 
@@ -170,6 +174,7 @@ follow the instructions there.
 ## Setup
 
 
+<!--
 ### Git LFS
 
 This repo uses [Git Large File Storage][git-lfs] (git LFS) for large files. If
@@ -185,6 +190,7 @@ clone`. The large files will be downloaded automatically with the rest of the
 repo.
 
 [git-lfs]: https://git-lfs.github.com/
+-->
 
 
 ### R Packages
