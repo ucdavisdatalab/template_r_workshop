@@ -59,8 +59,8 @@ repo:
 # Workshop: YOUR WORKSHOP TITLE
 
 _[UC Davis DataLab](https://datalab.ucdavis.edu/)_  
-_QUARTER YEAR_
-_Instructor: YOUR NAME <<YOUR_EMAIL@ucdavis.edu>>_
+_QUARTER YEAR_  
+_Instructor: YOUR NAME <<YOUR_EMAIL@ucdavis.edu>>_  
 _Maintainer: MAINTAINER'S NAME <<MAINTAINER_EMAIL@ucdavis.edu>>_
 
 * [Reader](https://ucdavisdatalab.github.io/YOUR_REPOSITORY/)
