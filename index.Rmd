@@ -6,10 +6,13 @@ date: "`r Sys.Date()`"
 github-repo: ucdavisdatalab/YOUR_REPO
 url: "https://ucdavisdatalab.github.io/YOUR_REPO/"
 
+lang: en-us
+
 site: "bookdown::bookdown_site"
 knit: "bookdown::render_book"
 output:
   bookdown::gitbook:
+    fig_caption: false
     config:
       toc:
         before: |
