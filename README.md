@@ -31,9 +31,9 @@ repo:
     You can skip this step if you're not going to use **renv**.
 
 2. `index.Rmd`: Replace the all-caps text with your workshop details.
-    + Title (in 2 places, 1 of them in the `output:` HTML block)
+    + Title (in 2 places, 1 of them in the _output.yml file)
     + Author's name
-    + Repo name (in 4 places, 2 of them in the `output:` HTML block)
+    + Repo name (in 4 places, 2 of them in the _output.yml file)
     + Description, learning goals, & prerequisites
 
 3. `README.md`: Replace the all-caps text with your workshop details.
@@ -43,19 +43,30 @@ repo:
     + Reader URL
     + Event URL
     + Description, learning goals, & prerequisites
+    
+4. `_output.yml`: Replace the all-caps text with your workshop details.
+    + Title 
+    + Repo name (2 places)
 
-4. If this workshop does not have an assessment, delete `99_assessment.Rmd`.
+5. If this workshop does not have an assessment, delete `99_assessment.Rmd`.
 
-5. GitHub: In the repo's About section, add the reader URL and appropriate
+6. GitHub: In the repo's About section, add the reader URL and appropriate
    tags.
 
-6. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
+7. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
    `main` and the directory to `docs/`.
+   
+8. If you want to include a downloadable pdf version of the reader, uncomment
+   the code `download: ["pdf"]` in the `_output.yml` file and rename the pdf 
+   `_main.pdf` and add it to `docs/`. if you would like to include other file
+   types, add the extension to the `download` option (ex. 
+   `download: ["pdf", "epub"]`), and add the file to `docs/` with the name
+   `_main.*` (ex. `_main.epub`)
 
-7. `README.md`: Remove these template instructions, which end at the `#
+9. `README.md`: Remove these template instructions, which end at the `#
    Workshop:` header below
 
-8. `git add` all changed files, then `git commit` and `git push`.
+10. `git add` all changed files, then `git commit` and `git push`.
 
 
 # Workshop: YOUR WORKSHOP TITLE
