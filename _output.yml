@@ -1,7 +1,8 @@
 bookdown::gitbook:
   fig_caption: false
   config:
-    download: ["pdf"]
+    # download:
+    #   - ["reader.pdf", "PDF"]
     toc:
       before: |
         <li><a href="https://datalab.ucdavis.edu/">

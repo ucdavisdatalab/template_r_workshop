@@ -56,18 +56,24 @@ repo:
 7. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
    `main` and the directory to `docs/`.
    
-8. If you want to include a downloadable pdf version of the reader, uncomment
-   the code `download: ["pdf"]` in the `_output.yml` file and rename the pdf 
-   `_main.pdf` and add it to `docs/`. if you would like to include other file
-   types, add the extension to the `download` option (ex. 
-   `download: ["pdf", "epub"]`), and add the file to `docs/` with the name
-   `_main.*` (ex. `_main.epub`)
+8. If you want to include a downloadable version of the reader
+    + Uncomment the first `bookdown::render_book()` call in `knitr.R`
+    + Uncomment the code `download` chunk in the `_output.yml` file
+    + If you would like to change the name of the pdf file, you need to change
+      the the `output_file` argument in `bookdown::render_book()` and the file
+      name in the `download` chunk of `_output.yml`. 
+    + If you want to change the type of file, change the `output_format` 
+      argument in `bookdown::render_book()`, as well as the file extension and
+      file type in the `download` chunk of `_output.yml`.
+    + Refer to [the bookdown HTML documentation][bookdown] for further 
+      information.
 
 9. `README.md`: Remove these template instructions, which end at the `#
    Workshop:` header below
 
 10. `git add` all changed files, then `git commit` and `git push`.
 
+[bookdown]: https://bookdown.org/yihui/bookdown/html.html#html
 
 # Workshop: YOUR WORKSHOP TITLE
 
