@@ -31,9 +31,9 @@ repo:
     You can skip this step if you're not going to use **renv**.
 
 2. `index.Rmd`: Replace the all-caps text with your workshop details.
-    + Title (in 2 places, 1 of them in the `output:` HTML block)
+    + Title (in 2 places, 1 of them in the _output.yml file)
     + Author's name
-    + Repo name (in 4 places, 2 of them in the `output:` HTML block)
+    + Repo name (in 4 places, 2 of them in the _output.yml file)
     + Description, learning goals, & prerequisites
 
 3. `README.md`: Replace the all-caps text with your workshop details.
@@ -43,20 +43,25 @@ repo:
     + Reader URL
     + Event URL
     + Description, learning goals, & prerequisites
+    
+4. `_output.yml`: Replace the all-caps text with your workshop details.
+    + Title 
+    + Repo name (2 places)
 
-4. If this workshop does not have an assessment, delete `99_assessment.Rmd`.
+5. If this workshop does not have an assessment, delete `99_assessment.Rmd`.
 
-5. GitHub: In the repo's About section, add the reader URL and appropriate
+6. GitHub: In the repo's About section, add the reader URL and appropriate
    tags.
 
-6. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
+7. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
    `main` and the directory to `docs/`.
-
-7. `README.md`: Remove these template instructions, which end at the `#
+   
+8. `README.md`: Remove these template instructions, which end at the `#
    Workshop:` header below
 
-8. `git add` all changed files, then `git commit` and `git push`.
+9. `git add` all changed files, then `git commit` and `git push`.
 
+[bookdown]: https://bookdown.org/yihui/bookdown/html.html#html
 
 # Workshop: YOUR WORKSHOP TITLE
 
@@ -102,7 +107,10 @@ To make alterations to the reader:
     these in `docs/` automatically.
 
 4.  Run `knit.R` to regenerate the HTML files in the `docs/`. You can do this
-    in the shell with `./knit.R` or in R with `source("knit.R")`.
+    in the shell with `./knit.R` or in R with `source("knit.R")`. If you would
+    like to include a PDF copy of the reader, add the flag `-p` (or `--pdf`).
+    This will generate a `docs/_main.pdf` file, available for download via the
+    menu bar in the reader.
 
 5.  Run `renv::snapshot()` in an R session at the top level of the repo to
     automatically add any packages your code uses to the project package
