@@ -56,22 +56,10 @@ repo:
 7. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
    `main` and the directory to `docs/`.
    
-8. If you want to include a downloadable version of the reader
-    + Uncomment the first `bookdown::render_book()` call in `knitr.R`
-    + Uncomment the code `download` chunk in the `_output.yml` file
-    + If you would like to change the name of the pdf file, you need to change
-      the the `output_file` argument in `bookdown::render_book()` and the file
-      name in the `download` chunk of `_output.yml`. 
-    + If you want to change the type of file, change the `output_format` 
-      argument in `bookdown::render_book()`, as well as the file extension and
-      file type in the `download` chunk of `_output.yml`.
-    + Refer to [the bookdown HTML documentation][bookdown] for further 
-      information.
-
-9. `README.md`: Remove these template instructions, which end at the `#
+8. `README.md`: Remove these template instructions, which end at the `#
    Workshop:` header below
 
-10. `git add` all changed files, then `git commit` and `git push`.
+9. `git add` all changed files, then `git commit` and `git push`.
 
 [bookdown]: https://bookdown.org/yihui/bookdown/html.html#html
 
@@ -119,7 +107,10 @@ To make alterations to the reader:
     these in `docs/` automatically.
 
 4.  Run `knit.R` to regenerate the HTML files in the `docs/`. You can do this
-    in the shell with `./knit.R` or in R with `source("knit.R")`.
+    in the shell with `./knit.R` or in R with `source("knit.R")`. If you would
+    like to include a PDF copy of the reader, add the flag `-p` (or `--pdf`).
+    This will generate a `docs/_main.pdf` file, available for download via the
+    menu bar in the reader.
 
 5.  Run `renv::snapshot()` in an R session at the top level of the repo to
     automatically add any packages your code uses to the project package
