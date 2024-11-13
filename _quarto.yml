@@ -15,7 +15,8 @@ book:
   chapters:
     - "index.qmd"
     # List your chapters in order here.
-    - "chapters/99_assessment.qmd"
+    - "chapters/references.qmd"
+    - "chapters/assessment.qmd"
 
   # Formatting (be careful about changing these):
   date: now
@@ -31,6 +32,9 @@ format:
     toc: true
   # Uncomment to also generate a PDF:
   # pdf: default
+
+# Uncommentt if you want to use BibTex or BibLaTeX references.
+# bibliography: references.bib
 
 # Cache computations from each chapter:
 execute:

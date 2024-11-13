@@ -1,17 +1,11 @@
----
-title: YOUR WORKSHOP TITLE
-author: [YOUR NAME]
-date: "`r Sys.Date()`"
+# Overview {.unnumbered}
 
-github-repo: ucdavisdatalab/YOUR_REPO
-url: "https://ucdavisdatalab.github.io/YOUR_REPO/"
+:::{.callout-note}
+##### Learning Goals
 
-lang: en-us
+After completing this chapter, learners should be able to:
 
-site: "bookdown::bookdown_site"
-knit: "bookdown::render_book"
----
+* YOUR LEARNING GOALS
+:::
 
-# Overview {-}
-
-YOUR DESCRIPTION, LEARNING GOALS, PREREQUISITES, ETC
+YOUR DESCRIPTION, PREREQUISITES, ETC
