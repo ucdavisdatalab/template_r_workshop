@@ -38,7 +38,7 @@ To get started:
 # Workshop: WORKSHOP_TITLE
 
 _[UC Davis DataLab][datalab]_  
-_Last taught: QUARTER YEAR_  
+_QUARTER YEAR_  
 _Author(s): YOUR_NAME_  
 _Maintainer: MAINTAINER_NAME <<MAINTAINER_EMAIL@ucdavis.edu>>_
 
