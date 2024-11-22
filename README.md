@@ -5,7 +5,8 @@ DataLab. The template uses [Quarto][] to render the reader.
 
 To get started:
 
-1. Create a new repo on GitHub from this template ([instructions][gh]).
+1. Create a new repo on GitHub from this template
+   ([instructions][gh-templates]).
 
 2. In the repo (on GitHub):
     * Navigate to `Settings -> Pages`. Set GitHub Pages to deploy from branch
@@ -29,6 +30,8 @@ To get started:
 
 6. Follow the steps in [Contributing](#contributing) to save and upload your
    changes.
+
+[gh-templates]: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
 
 -----
 
