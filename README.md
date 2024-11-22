@@ -1,228 +1,116 @@
-# Template: Workshop Reader
+# Template: R Workshop Reader
 
-This repository is a template for workshop readers for the UC Davis DataLab.
-This template uses **bookdown** to knit the reader. You can also optionally use
-**renv** to manage packages and Git Large File Storage to manage large files
-(instructions included).
+This repository is a template for R-specific workshop readers for the UC Davis
+DataLab. The template uses [Quarto][] to render the reader.
 
-To get started, create a new repo on GitHub from this template
-([instructions][gh]), then `git clone` your new repo.
+To get started:
 
-[gh]: https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/creating-a-repository-from-a-template
+1. Create a new repo on GitHub from this template ([instructions][gh]).
 
-Once you've cloned the repo, here's a checklist of things to do to prepare the
-repo:
+2. In the repo (on GitHub):
+    * Navigate to `Settings -> Pages`. Set GitHub Pages to deploy from branch
+      `main` and directory `docs/`.
+    * Navigate to the front page and click the gear icon next to "About". Add a
+      short description, check "Use your GitHub Pages website", and add
+      relevant topic tags (such as `ucdavis`, `ucdavis-datalab`, `workshop`,
+      `teaching-materials`, and `data-science`).
 
-1. **renv** (optional): To set up **renv**, open R at the top level of the repo
-   and run:
+3. Copy the repo your local machine with `git clone`.
 
-    ```r
-    renv::init()
-    ```
+4. Edit the following files (replace all-caps text with your workshop's
+   metadata):
+    * `README.md` (this file)
+    * `_quarto.yml`
+    * `index.qmd`
+    * `chapters/assessment.qmd` (delete if there is no assessment)
 
-    Restart R. Then, to install the **bookdown** toolchain to the project
-    package library, run:
+5. Delete these instructions from `README.md`. The instructions end at the
+   horizontal rule (`-----`) below.
 
-    ```r
-    install.packages("bookdown")
-    renv::snapshot()
-    ```
+6. Follow the steps in [Contributing](#contributing) to save and upload your
+   changes.
 
-    You can skip this step if you're not going to use **renv**.
+-----
 
-2. `index.Rmd`: Replace the all-caps text with your workshop details.
-    + Title (in 2 places, 1 of them in the _output.yml file)
-    + Author's name
-    + Repo name (in 4 places, 2 of them in the _output.yml file)
-    + Description, learning goals, & prerequisites
+# Workshop: WORKSHOP_TITLE
 
-3. `README.md`: Replace the all-caps text with your workshop details.
-    + Title
-    + Quarter & year
-    + Author's name & email
-    + Reader URL
-    + Event URL
-    + Description, learning goals, & prerequisites
-    
-4. `_output.yml`: Replace the all-caps text with your workshop details.
-    + Title 
-    + Repo name (2 places)
+_[UC Davis DataLab][datalab]_  
+_Last taught: QUARTER YEAR_  
+_Author(s): YOUR_NAME_  
+_Maintainer: MAINTAINER_NAME <<MAINTAINER_EMAIL@ucdavis.edu>>_
 
-5. If this workshop does not have an assessment, delete `99_assessment.Rmd`.
+The reader for this workshop is [here][reader].
 
-6. GitHub: In the repo's About section, add the reader URL and appropriate
-   tags.
+SHORT DESCRIPTION OF WORKSHOP
 
-7. GitHub: In the repo's Settings page, enable GitHub pages. Set the branch to
-   `main` and the directory to `docs/`.
-   
-8. `README.md`: Remove these template instructions, which end at the `#
-   Workshop:` header below
-
-9. `git add` all changed files, then `git commit` and `git push`.
-
-[bookdown]: https://bookdown.org/yihui/bookdown/html.html#html
-
-# Workshop: YOUR WORKSHOP TITLE
-
-_[UC Davis DataLab](https://datalab.ucdavis.edu/)_  
-_QUARTER YEAR_  
-_Instructor: YOUR NAME <<YOUR_EMAIL@ucdavis.edu>>_  
-_Maintainer: MAINTAINER'S NAME <<MAINTAINER_EMAIL@ucdavis.edu>>_
-
-* [Reader](https://ucdavisdatalab.github.io/YOUR_REPOSITORY/)
-* [Event Page](https://datalab.ucdavis.edu/eventscalendar/YOUR_EVENT/)
-
-YOUR DESCRIPTION, LEARNING GOALS, PREREQUISITES, ETC
+[datalab]: https://datalab.ucdavis.edu/
+[reader]: https://ucdavisdatalab.github.io/YOUR_REPOSITORY/
 
 
 ## Contributing
 
-The course reader is a live webpage, hosted through GitHub, where you can enter
-curriculum content and post it to a public-facing site for learners.
+The workshop reader is written in Markdown and rendered with [Quarto][]. To
+modify the reader:
 
-To make alterations to the reader:
-	  
-1.  Check in with the reader's current maintainer and notify them about your 
-    intended changes. Maintainers might ask you to open an issue, use pull 
-    requests, tag your commits with versions, etc.
+1.  If it's your first time contributing, start with [Setup](#setup).
 
-2.  Run `git pull`, or if it's your first time contributing, see
-    [Setup](#setup).
+2.  Talk to the reader's maintainer about your intended changes. The
+    maintainer might ask you to consult existing issues, make pull requests,
+    tag your commits with versions, etc.
 
-3.  Edit an existing chapter file or create a new one. Chapter files are R
-    Markdown files (`.Rmd`) at the top level of the repo. Enter your text,
-    code, and other information directly into the file. Make sure your file:
+3.  Run `git pull` to make sure you have the latest changes.
 
-    - Follows the naming scheme `##_topic-of-chapter.Rmd` (the only exception
-      is `index.Rmd`, which contains the reader's front page).
-    - Begins with a first-level header (like `# This`). This will be the title
+3.  Edit an existing chapter file or create a new one. Chapter files are in the
+    `chapters/` directory and are Quarto Markdown files (`.qmd`). Chapter files
+    should:
+
+    * Follow the file naming scheme `##_title-of-chapter.qmd` (for numbered
+      chapters) or `title-of-chapter.qmd` (for unnumbered chapters).
+    * Begin with a first-level header (like `# This`). This will be the title
       of your chapter. Subsequent section headers should be second-level
       headers (like `## This`) or below.
-    - Uses caching for resource-intensive code (see [Caching](#caching)).
 
-    Put any supporting resources in `data/` or `img/`. For large files, see
-    [Large Files](#large-files). You do not need to
-    add resources generated by your R code (such as plots). The knit step saves
-    these in `docs/` automatically.
+    Put any supporting resources in `data/` or `images/`. Store large files (>
+    1 MB), such as data sets, on Google Drive, Box, or other cloud storage
+    rather than GitHub.
 
-4.  Run `knit.R` to regenerate the HTML files in the `docs/`. You can do this
-    in the shell with `./knit.R` or in R with `source("knit.R")`. If you would
-    like to include a PDF copy of the reader, add the flag `-p` (or `--pdf`).
-    This will generate a `docs/_main.pdf` file, available for download via the
-    menu bar in the reader.
+4.  Run `quarto render` to render the reader (the files in `docs/`). This can
+    be time-consuming; if you're not done editing and just want a quick
+    preview, you can use `quarto preview` instead.
 
-5.  Run `renv::snapshot()` in an R session at the top level of the repo to
-    automatically add any packages your code uses to the project package
-    library.
+5.  When you're finished editing, run `git add` on:
 
-6.  When you're finished, `git add`:
-    - Any files you added or edited directly, including in `data/` and `img/`
-    - `docs/` (all of it)
-    - `_bookdown_files/` (contains the **knitr** cache)
-    * `renv.lock` (contains the **renv** package list)
-<!--
-    - `.gitattributes` (contains the Git LFS file list)
--->
+    * Any `.qmd` files you added or edited in `chapters/`
+    * Any image files you added or edited in `images/`
+    * The entire `_freeze/` directory
+    * Any other files you added or edited
 
-    Then `git commit` and `git push`. The live web page will update
-    automatically after 1-10 minutes.
+    Then run `git commit` to save the files and `git push` to upload them to
+    GitHub.
 
+The reader is hosted by GitHub Pages as a live, public website. The files for
+the website are stored in `docs/` on branch `main`. To update the website:
 
-### Caching
+1.  Run `quarto render` to render the reader (the files in `docs/`).
 
-If one of your code chunks takes a lot of time or memory to run, consider
-caching the result, so the chunk won't run every time someone knits the
-reader. To cache a code chunk, add `cache=TRUE` in the chunk header. It's
-best practice to label cached chunks, like so:
+2.  Run `git add docs/`, then `git commit` and `git push`.
 
-````
-```{r YOUR_CHUNK_NAME, cache=TRUE}
-# Your code...
-```
-````
+Then the website will update automatically after a few minutes.
 
-Cached files are stored in the `_bookdown_files/` directory. If you ever want
-to clear the cache, you can delete this directory (or its subdirectories).
-The cache will be rebuilt the next time you knit the reader.
-
-Beware that caching doesn't work with some packages, especially packages that
-use external libraries. Because of this, it's best to leave caching off for
-code chunks that are not resource-intensive.
-
-
-<!--
-### Large Files
-
-If you want to include a large file (say over 1 MB), you should use git LFS.
-You can register a large file with git LFS with the shell command:
-
-```sh
-git lfs track YOUR_FILE
-```
-
-This command updates the `.gitattributes` file at the top level of the repo. To
-make sure the change is saved, you also need to run:
-
-```sh
-git add .gitattributes
-```
-
-Now that your large is registered with git LFS, you can add, commit, and push
-the file with git the same way you would any other file, and git LFS will
-automatically intercede as needed.
-
-GitHub provides 1 GB of storage and 1 GB of monthly bandwidth free per repo for
-large files. If your large file is more than 50 MB, check with the other
-contributors before adding it.
--->
-
-### Github Actions
-
-GitHub Actions can be set up to automatically render your reader when you push 
-new content to a repo. If you would like to use this function, download the 
-materials in [datalab-dev/utilities/render_bookdown_site][render-site] and 
-follow the instructions there.
-
-[render-site]: https://github.com/datalab-dev/utilities/tree/main/render_bookdown_site
 
 ## Setup
 
+The reader is rendered with [Quarto][]. Make sure it's installed before
+rendering the reader.
 
-<!--
-### Git LFS
+[Quarto]: https://quarto.org/
 
-This repo uses [Git Large File Storage][git-lfs] (git LFS) for large files. If
-you don't have git LFS installed, [download it][git-lfs] and run the installer.
-Then in the shell (in any directory), run:
+The reader might also depend on specific R packages. If the maintainer has
+opted to use [renv][], open R in this repo and run `renv::restore()` to install
+them. If not, you'll have to use trial-and-error to determine which packages to
+install.
 
-```sh
-git lfs install
-```
-
-Then your one-time setup of git LFS is done. Next, clone this repo with `git
-clone`. The large files will be downloaded automatically with the rest of the
-repo.
-
-[git-lfs]: https://git-lfs.github.com/
--->
+[renv]: https://rstudio.github.io/renv/
 
 
-### R Packages
-
-This repo uses [**renv**](https://rstudio.github.io/renv/) for package
-management. Install **renv** according to the installation instructions on
-their website.
-
-Then open an R session at the top level of the repo and run:
-
-```r
-renv::restore()
-```
-
-This will download and install the correct versions of all the required
-packages to **renv**'s package library. This is separate from your global R
-package library and will not interfere with other versions of packages you have
-installed.
-
-[Back to Top](#top)
+([back to top](#))
