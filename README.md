@@ -52,6 +52,13 @@ SHORT DESCRIPTION OF WORKSHOP
 
 ## Contributing
 
+> [!IMPORTANT]
+> Before you contribute, make sure to take a look at the
+> [workshop reader style guide][style] in the [DataLab Handbook][handbook].
+
+[style]: https://github.com/datalab-dev/handbook/tree/main/workshops
+[handbook]: https://github.com/datalab-dev/handbook
+
 The workshop reader is written in Markdown and rendered with [Quarto][]. To
 modify the reader:
 
