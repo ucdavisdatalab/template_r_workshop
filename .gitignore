@@ -30,3 +30,6 @@ docs/*.md
 .Rproj.user
 
 /.quarto/
+# pixi environments
+.pixi/*
+!.pixi/config.toml
