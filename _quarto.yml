@@ -24,8 +24,13 @@ book:
   # Formatting (be careful about changing these):
   date: now
   repo-actions: [issue, source]
+  open-graph: true
+  twitter-card: true
+  favicon: "/images/logos/datalab-logo_square_150x150.png"
+  image: "/images/logos/datalab-logo_opengraph_1200x630.png"
+  image-alt: "The logo of the UC Davis DataLab."
   sidebar:
-    logo: "images/datalab-logo-full-color-rgb-1.png"
+    logo: "/images/logos/datalab-logo-full-color-rgb.png"
     logo-alt: "The logo of the UC Davis DataLab."
     logo-href: "https://datalab.ucdavis.edu/"
 
