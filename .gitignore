@@ -1,3 +1,6 @@
+# Project-specific
+_build/*
+
 # General
 .DS_Store
 .AppleDouble
@@ -24,12 +27,13 @@ Network Trash Folder
 Temporary Items
 .apdisk
 
-# Bookdown intermediate files
+# Quarto/Bookdown files
 _main.rds
 docs/*.md
 .Rproj.user
-
 /.quarto/
+**/*.quarto_ipynb
+
 # pixi environments
 .pixi/*
 !.pixi/config.toml
