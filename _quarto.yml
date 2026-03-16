@@ -8,13 +8,16 @@ project:
 
 book:
   # Metadata (fill this in):
-  repo-url: "https://github.com/ucdavisdatalab/WORKSHOP_NAME"
-  title: "WORKSHOP_TITLE"
   author:
-    - "AUTHOR_NAME"
+    - "YOUR_NAME"
+  title: "WORKSHOP_TITLE"
+  description: "Reader for the WORKSHOP_TITLE workshop."
+  repo-url: "https://github.com/ucdavisdatalab/WORKSHOP_NAME"
+  site-url: "https://ucdavisdatalab.github.io/WORKSHOP_NAME"
   chapters:
     - "index.qmd"
     # List your chapters in order here.
+  appendices:
     - "chapters/references.qmd"
     - "chapters/assessment.qmd"
 
@@ -30,10 +33,26 @@ format:
   html:
     theme: cosmo
     toc: true
+    include-in-header:
+      - text: |
+          <style>
+          .callout.callout-style-default .callout-body {
+            padding: 0 1.5rem 0;
+          }
+          .cell-output-stdout {
+            overflow-y: scroll;
+            max-height: 30rem;
+            margin-bottom: 0.75rem;
+          }
+          #quarto-sidebar a.text-start {
+            margin-top: 1rem;
+            font-weight: bold;
+          }
+          </style>
   # Uncomment to also generate a PDF:
   # pdf: default
 
-# Uncommentt if you want to use BibTex or BibLaTeX references.
+# Uncomment to use BibTeX or BibLaTeX references:
 # bibliography: references.bib
 
 # Cache computations from each chapter:
