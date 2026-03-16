@@ -3,6 +3,8 @@
 This repository is a template for R-specific workshop readers for the UC Davis
 DataLab. The template uses [Quarto][] to render the reader.
 
+[Quarto]: https://quarto.org/
+
 To get started:
 
 1. Create a new repo on GitHub from this template
@@ -22,17 +24,15 @@ To get started:
    metadata):
     * `README.md` (this file)
     * `_quarto.yml`
+    * `pixi.toml`
     * `index.qmd`
     * `chapters/assessment.qmd` (delete if there is no assessment)
 
 5. Delete these instructions from `README.md`. The instructions end at the
    horizontal rule (`-----`) below.
 
-6. Follow the steps in [Contributing](#contributing) to save and upload your
-   changes.
-
-[gh-templates]: https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template
-
+6. Follow the steps in [`CONTRIBUTING.md`](CONTRIBUTING.md) to save and upload
+   your changes.
 
 -----
 
