@@ -1,9 +1,7 @@
 # Overview {.unnumbered}
 
-:::{.callout-note}
-##### Learning Goals
-
-After completing this chapter, learners should be able to:
+:::{.callout-note title="Learning Goals" collapse="false"}
+After this lesson, you should be able to:
 
 * YOUR LEARNING GOALS
 :::
